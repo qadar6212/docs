@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Private Admin App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Login -->
+        <div id="loginDiv" class="card">
+            <h1>Login</h1>
+            <form id="loginForm">
+                <input type="text" id="user" placeholder="Username" required>
+                <input type="password" id="pass" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p id="loginMessage"></p>
+        </div>
+
+        <!-- Admin Panel -->
+        <div id="adminPanel" class="card" style="display:none;">
+            <h2>Admin Dashboard</h2>
+            <div class="profile">
+                <p>Logged in as: <span id="adminName"></span></p>
+            </div>
+
+            <form id="addUserForm">
+                <input type="text" placeholder="New Username" id="newUser" required>
+                <input type="password" placeholder="New Password" id="newPass" required>
+                <label><input type="checkbox" id="isAdmin"> Make Admin</label>
+                <button type="submit">Add User</button>
+            </form>
+
+            <h3>Users List</h3>
+            <ul id="usersList"></ul>
+        </div>
+
+        <!-- Upload Section -->
+        <div id="uploadSection" class="card" style="display:none;">
+            <h2>Upload Files</h2>
+            <form id="uploadForm">
+                <input type="file" id="fileInput" accept=".pdf,image/*" required>
+                <button type="submit">Upload</button>
+            </form>
+            <div id="filesList"></div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
